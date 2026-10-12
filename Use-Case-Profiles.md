@@ -24,9 +24,9 @@ An operator logs a service outage and preserves dated observations. The diagnosi
 
 **Primary archetype:** `diagnostic-causal`. **Supporting:** `registre-evenementiel`, `etat-systemes`, `composition-hybride`.
 
-**Possible inputs:** symptômes, journaux, états, tests.
+**Possible inputs:** symptoms, event logs, observed states, test results.
 
-**Candidate outputs:** hypothèses priorisées, tests concluants, mesures recommandées.
+**Candidate outputs:** candidate causes, discriminating tests, recommended actions.
 
 **Integrity requirement:** Record observed results and uncertainty explicitly. An unconfirmed hypothesis remains unconfirmed even if it appears in a prominent diagram.
 
@@ -46,9 +46,9 @@ Document a procedure that names prerequisites, authorized roles, branching condi
 
 **Primary archetype:** `procedure-protocole`. **Supporting:** `registre-evenementiel`, `simulation-transition`.
 
-**Possible inputs:** étapes, rôles, conditions, exceptions.
+**Possible inputs:** steps, roles, preconditions, exceptions.
 
-**Candidate outputs:** procédure structurée, grille d’exécution, points de contrôle.
+**Candidate outputs:** structured procedure, execution checklist, control points.
 
 **Integrity requirement:** A documented branch does not grant authorization to take that action. Operational safeguards remain external to this archetype.
 
@@ -70,9 +70,9 @@ A collector organizes observational categories and related names. The taxonomy t
 
 **Primary archetype:** `taxonomie-classification`. **Supporting:** `referentiel-semantique`.
 
-**Possible inputs:** noms, critères de classement, synonymes, sources.
+**Possible inputs:** names, classification rules, synonyms, sources.
 
-**Candidate outputs:** arbre taxonomique, glossaire, référentiel de classes.
+**Candidate outputs:** taxonomic tree, glossary, class reference.
 
 **Integrity requirement:** An observed specimen, a classification claim, and a nomenclature source are separate kinds of evidence.
 
@@ -92,9 +92,9 @@ An inventory tracks system identity and observed condition across several dimens
 
 **Primary archetype:** `etat-systemes`. **Supporting:** `registre-evenementiel`.
 
-**Possible inputs:** systèmes, indicateurs, dates, versions.
+**Possible inputs:** systems, metrics, timestamps, versions.
 
-**Candidate outputs:** matrice d’état, écarts, suivis.
+**Candidate outputs:** state matrix, deviations, follow-up items.
 
 **Integrity requirement:** Do not equate desired configuration, current measurement, and interpreted health status.
 
@@ -115,9 +115,9 @@ A restricted record may track meetings, agreed actions, supporting documents and
 
 **Primary archetype:** `dossier-suivi`. **Supporting:** `registre-evenementiel`, `deposition-temoignage`.
 
-**Possible inputs:** notes, rencontres, pièces, actions.
+**Possible inputs:** meetings, notes, documents, actions.
 
-**Candidate outputs:** dossier structuré, suivi chronologique, synthèses.
+**Candidate outputs:** case dossier, timeline, summaries.
 
 **Integrity requirement:** This model is not an HR application. No real personal data belongs in the public template; permissions and retention must be enforceable outside the descriptive model.
 
