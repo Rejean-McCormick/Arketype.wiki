@@ -1,8 +1,14 @@
 # Validation and Testing
 
-Arketype uses Python's standard-library `unittest` suite and the bundled Kristal Authoring Kit to check local repository consistency.
+Arketype 1.6.0 uses the standard-library `unittest` suite and bundled Authoring Kit tools to validate its **local design library and workspace scaffolds**.
 
-## Run checks
+## Documented 1.6.0 results
+
+The shipped `VALIDATION_160.md` records **78 tests executed, 0 failures, 0 errors, 2 skips**, corresponding to **76 passing** and two skipped external-integration tests. The repository's `validate --check-kit` command also reports **PASS**.
+
+The two skipped checks require independently configured exact copies of the external diK and Framework sources. **No production-size Wikidata test, complete cross-repo conformance qualification or native Windows deployment certification is claimed.** These figures describe the Arketype **1.6.0 release**, not a fresh test of the published GitHub Wiki.
+
+## Run locally from the Arketype repository root
 
 ```bash
 python -m unittest discover -s tests -v
@@ -10,25 +16,21 @@ python arketype.py validate
 python arketype.py validate --check-kit
 ```
 
-The repository's GitHub Actions workflow (`.github/workflows/tests.yml`) runs unit tests and workspace checks on push and pull requests when hosted on GitHub.
+The source repository's GitHub Actions workflow can run unit tests and local workspace checks after hosting/configuration. The Wiki itself is a separate documentation repository and does not execute these tests when published.
 
-## What the checks cover
+## What checks cover
 
-- Catalogue entries, IDs, slugs, file paths and candidate family names.
-- Empty template canons and non-normative statuses.
-- Distinct workspace identities across all 19 shipped templates.
-- Alignment of the 14 recipes and the five profiles to known archetypes.
-- Diagram node and edge references across the 24 situated diagrams.
-- Local Kit `check` verification for every neutral template.
-- Local instantiation of selected new workspaces and preservation of independent identities.
-- HTML generation, source links, logo reference and brand-color presence.
+- The **19** archetypes, source slugs, families, identities and neutral workspaces.
+- The **23** `design_only` recipes, **21** profiles and **40** situated diagrams.
+- Distinct `state_ref` values and no claims of populated canonical domain truth.
+- Regenerated **19 historical v9 build receipts**, with no invented canonical domain artifacts.
+- Separation of the blank deposition form (`deposition-temoignage`) from the casefile form (`dossier-suivi`).
+- Existence and exact hash of the **user-supplied SVG** (`assets/logo-k.svg`) and derived Tkinter PNG.
+- Bundled Kit **4.0.0-draft.3** vendor-file pins and opt-in v11 empty creation; read-only diK references.
+- HTML catalogue generation and local CLI/GUI smoke checks in the stated environments.
 
-The v1.4.0 release report documents baseline release tests; additional ecosystem tests run in this version, including Local Kit checks, and a Linux virtual-display launcher smoke test. Run the suite after editing this library; previous results do not guarantee future changes are correct.
+## What it does **not** prove
 
-## What the checks explicitly do not prove
+Technical `check` ≠ semantic qualification ≠ `build-v9` ≠ publication ≠ activation. No validation establishes factual correctness, clinical/legal suitability, production privacy, live network reachability, TCK completion, or integrity of an arbitrary user's Wikidata mirror.
 
-They do not verify factual truth, the scientific correctness of a taxonomy, causal validity of a diagnosis, medical or legal fitness of a protocol, employee-record governance, production security, or automatic compliance with a future Framework release.
-
-**Important distinction:** `check` is not `build-v9`; building is not qualification; qualification is not publication; publication is not activation.
-
-**See also:** [Security and Boundaries](Security-and-Boundaries), [Working with Templates](Working-with-Templates).
+**Sources in the Arketype release:** `VALIDATION_160.md`, `RAPPORT_TESTS.md`, `docs/15_MISE_A_JOUR_ARKETYPE_160.md`. **See also:** [[Security-and-Boundaries]] · [[diK-Catalog-Exchange-v11]] · [[Update-Notes-v1-6]].

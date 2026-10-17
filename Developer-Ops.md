@@ -11,9 +11,9 @@ The desktop **Developer Ops** screen provides a supervised command palette and a
 | `validate`, `validate --check-kit` | Validate catalogue and optionally all Local Kit templates | No |
 | `test` | Run the Python unit test suite (may create temporary test workspaces) | No intended changes to shipped library |
 | `inventory` | Verify recorded local file hashes | No |
-| `compat [--framework DIR --kit DIR --workspace DIR --manager DIR --bootstrap DIR]` | Inspect selected local ecosystem sources and their status (read-only) | No |
 | `build-html` | Rebuild the local visual HTML from JSON | **Yes, local HTML only** |
 | `open-catalogue` | Open the local HTML in the default browser | No |
+| `compat` | Read-only local metadata/declared-version inspection for selected ecosystem sources, including optional Framework v11 and diK | No |
 | `clear` | Clear the console transcript | No |
 
 The long-running processes run in background threads; GUI updates remain on the main thread. The **Create Kristal** form is the designated operation for creating a workspace, including preview and explicit confirmation.
@@ -24,6 +24,6 @@ Developer Ops deliberately does not run arbitrary commands, execute downloaded s
 
 **Next:** [Desktop Launcher](Desktop-Launcher) · [CLI Reference](CLI-Reference) · [Security and Boundaries](Security-and-Boundaries)
 
-## Ecosystem Compatibility tab
+## v1.6 semantic ecosystem note
 
-The companion tab performs safe local file inspection, with explicit optional checkout paths. A hash or declared version match is **not** an independent qualification. See [Ecosystem Compatibility](Ecosystem-Compatibility) and [Ecosystem Alignment](../docs/ECOSYSTEM_ALIGNMENT.md).
+Developer Ops compatibility inspection is **metadata-only** and never independently certifies Framework v11 schemas, the external Kit, Wikidata, or a diK project. The optional `semantic-status` and `dik-coverage` CLI operations are documented under [[Semantic-Authoring-v11]] and [[diK-and-Dictionaries]]; diK execution requires an explicitly chosen local source tree; **1.0.0-alpha.7** is the documented baseline. Kit 4.0.0-draft.3 catalog selection and recovery are commands in the workspace-local Kit, not commands offered through Developer Ops. See [[diK-Catalog-Exchange-v11]].

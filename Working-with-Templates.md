@@ -21,6 +21,10 @@ The **recommended** workflow is `python arketype.py create`. It asks the Authori
 
 Avoid copying a template directory and treating its `state_ref`, receipts, or artifacts as the identity of a separate Kristal. The template files are examples, not transferable provenance for your new instance.
 
+## Optional v11-ready creation
+
+The 19 supplied historical templates remain on their original Kit 3.2.4 profile. To initialize a **new** blank Kit 4.0.0-draft.3 scaffold, use `create --authoring v11`; this creates `design/v11-semantic-readiness.json` but no canonical KQ/KP, valid dictionary or live Framework qualification. See [[Semantic-Authoring-v11]] and [[diK-Catalog-Exchange-v11]].
+
 ## What creation does *not* do
 
 - It does not generate domain facts, validated causal relationships, official procedures, or proofs.
