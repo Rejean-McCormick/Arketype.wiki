@@ -1,6 +1,6 @@
 # Desktop Launcher
 
-Arketype 1.6.0 ships a single Windows desktop entrypoint: **`Lancer_Arketype.pyw`**. Double-click it after extracting the whole repository. It requires Python 3.10+ and Tkinter, works offline, and uses the **original supplied SVG** (`assets/logo-k.svg`) and a derived Tkinter PNG (`assets/logo-k-ui.png`), with brand color `#1E6864`. The source SVG is preserved byte-for-byte in the 1.6.0 application archive.
+Arketype 1.6.0 declares a single Windows desktop entrypoint: **`Lancer_Arketype.pyw`**, requiring Python 3.10+ with Tkinter. In a complete installation, the UI references `assets/logo-k.svg` and `assets/logo-k-ui.png` with brand color `#1E6864`. **Neither application image file is present in the uploaded code snapshot.** Check the complete checkout before relying on the logo or declaring the Windows package validated. The Wiki has its own independently copied SVG.
 
 ## Four screens, three workflows
 
@@ -11,6 +11,6 @@ Arketype 1.6.0 ships a single Windows desktop entrypoint: **`Lancer_Arketype.pyw
 
 ## Usage boundaries
 
-No UI action publishes, synchronizes, activates, or authorizes an operational response. All composition recipes remain design-only. A workspace starts with no canonical domain content. GUI operations are local; the 1.6.0 validation exercised a Linux virtual display and checked the logo assets. A native Windows machine test remains outstanding.
+No UI action publishes, synchronizes, activates, or authorizes an operational response. All composition recipes remain design-only. A workspace starts with no canonical domain content. GUI operations are local. The historical 1.6.0 report describes Linux virtual-display testing, but those packaging checks fail against the provided code snapshot because image assets are missing. A native Windows machine test remains outstanding. See [[Snapshot-Verification-2026-10-27]].
 
 **Next:** [Developer Ops](Developer-Ops) · [Working with Templates](Working-with-Templates) · [Visual Grammar](Visual-Grammar)

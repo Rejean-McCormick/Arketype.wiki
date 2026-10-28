@@ -4,6 +4,8 @@ Start from a **local copy** of the full Arketype repository. Python **3.10 or la
 
 **Version note (Arketype 1.6.0):** legacy authoring remains default. Use `--authoring v11` only when you need a new empty Kit 4.0.0-draft.3 scaffold; it does not activate strict semantics. See [[Semantic-Authoring-v11]] and [[diK-and-Dictionaries]].
 
+> **Snapshot warning:** The uploaded code snapshot fails the local validation suite due to absent application logo assets, missing v9 receipts, and an extra dossier form. Check [[Snapshot-Verification-2026-10-27]] before treating it as a fully verified distribution.
+
 ## 1. Browse the visual catalogue
 
 Open `catalogue/index.html` from the extracted repository. Search by keyword, filter by family or structural pattern, and inspect the labeled diagrams. Each archetype card links to a descriptive JSON file; use-case cards link to their proposed composition recipes. The catalogue is an offline generated projection.
@@ -76,7 +78,7 @@ python arketype.py build-html
 
 Double-click **`Lancer_Arketype.pyw`** with Python 3.10+ and Tkinter. It opens one application with **Home**, **Catalogue**, **Create Kristal**, and **Developer Ops**. Search the catalogue, choose an archetype or use-case profile, and send it directly to the creation form. Preview a workspace before creating it.
 
-Developer Ops offers local `list`, `search`, `show`, `profile`, `recipes`, `validate`, `validate --check-kit`, `test`, `inventory`, and `build-html` operations. Enter `help` for the exact allowlist. There is **no arbitrary shell**, remote publication, or activation. Long-running operations run in the background so the window stays responsive. The launcher uses the original user-supplied SVG in `assets/logo-k.svg`, a derived desktop PNG and brand color `#1E6864`; the README does not embed the logo.
+Developer Ops offers local `list`, `search`, `show`, `profile`, `recipes`, `validate`, `validate --check-kit`, `test`, `inventory`, and `build-html` operations. Enter `help` for the exact allowlist. There is **no arbitrary shell**, remote publication, or activation. Long-running operations run in the background so the window stays responsive. The launcher references the original SVG and a derived PNG at the `assets/` paths and uses brand color `#1E6864`. **The uploaded code snapshot lacks those application image files**, so verify the complete checkout before relying on branding. No logo is embedded in the README.
 
 Native Windows testing remains a separate validation step; headless GUI tests have been performed on Linux.
 

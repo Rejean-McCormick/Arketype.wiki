@@ -1,8 +1,8 @@
 # Arketype — Wiki
 
-![Official Kristal logo](assets/logo-k.svg)
+<img src="assets/logo-k.svg" alt="Official Kristal logo" width="220">
 
-**Current release: Arketype `1.6.0`** — a non-normative visual and structural design library for Kristal workspaces. Its optional ecosystem baseline is **Kristal Framework `11.0.0-draft.4`**, bundled **Authoring Kit `4.0.0-draft.3`** for new v11-ready workspaces, and a **separately supplied diK `1.0.0-alpha.7`** CLI. These are draft/alpha dependencies, **not** a claim of full cross-repository qualification.
+**Declared release: Arketype `1.6.0`** — a non-normative visual and structural design library for Kristal workspaces. Its optional ecosystem baseline is **Kristal Framework `11.0.0-draft.4`**, bundled **Authoring Kit `4.0.0-draft.3`** for new v11-ready workspaces, and a **separately supplied diK `1.0.0-alpha.7`** CLI. These are draft/alpha dependencies, **not** a claim of full cross-repository qualification.
 
 Arketype answers: **Which structural archetype fits the knowledge you want to preserve?** It does not own the truth of domain facts, allocate semantic identifiers, approve Wikidata mappings, or publish Kristals.
 
@@ -17,7 +17,9 @@ Arketype answers: **Which structural archetype fits the knowledge you want to pr
 | Situated visual diagrams | **40** | Illustrative projections, not native Kristal graphs |
 | Visual patterns | **10** | Shared reader conventions |
 
-Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype.pyw` for the optional Windows desktop launcher. The original supplied SVG is preserved unchanged under `assets/logo-k.svg` in the **Arketype 1.6.0 code distribution**; this Wiki also includes the same SVG for documentation.
+Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype.pyw` for the optional Windows desktop launcher. This Wiki includes the supplied original SVG (`assets/logo-k.svg`, matching the recorded SHA-256). The **uploaded code snapshot**, however, does not contain the application `assets/` files; their presence in a complete local checkout must be verified.
+
+> **Snapshot verification (27 October 2026):** The uploaded code snapshot identifies itself as Arketype 1.6.0, but it does **not** include `assets/logo-k.svg`, `assets/logo-k-ui.png`, or the 19 `modeles/*/build/v9/build-receipt.json` files. It also still contains `modeles/dossier-suivi/design/fiche-deposition-vierge.json`. Re-running `python -m unittest discover -s tests -q` on this snapshot produced **78 tests: 67 passed, 6 failed, 3 errors, 2 skipped**. `python arketype.py validate --check-kit` did not pass. These results describe the **provided snapshot**, not necessarily an unfiltered local Git checkout. See [[Snapshot-Verification-2026-10-27]] for details.
 
 ## Get started
 
@@ -40,4 +42,4 @@ Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype
 
 Arketype's own tests validate design consistency and the local scaffold, not factual correctness, legal/clinical suitability, Framework TCK conformance, live Wikidata integration, publication or activation.
 
-**See also:** [[Architecture]] · [[Security-and-Boundaries]] · [[Glossary]] · [[FAQ]] · [[Update-Notes-v1-6]].
+**See also:** [[Architecture]] · [[Security-and-Boundaries]] · [[Glossary]] · [[FAQ]] · [[Update-Notes-v1-6]] · [[Snapshot-Verification-2026-10-27]].

@@ -32,8 +32,12 @@ The 19 supplied historical templates remain on their original Kit 3.2.4 profile.
 - It does not resolve rights, retention, consent, ownership or external references.
 - It does not publish, synchronize, activate or execute anything.
 
+## Snapshot packaging caveat
+
+The snapshot is missing the 19 historical `build/v9` receipts required by local validation. These files may have been filtered by the dump process. See [[Snapshot-Verification-2026-10-27]].
+
 ## Optional design forms
 
-`deposition-temoignage` includes a blank testimony/deposition form in `design/`. `dossier-suivi` includes a separate blank casefile form; these forms are intentionally not interchangeable. `etat-systemes` provides a blank system-state matrix example. Do not populate these public repository templates with real identifying or sensitive information.
+`deposition-temoignage` includes a blank testimony/deposition form in `design/`. `dossier-suivi` has its own blank follow-up form, but **the supplied snapshot also contains an unwanted deposition form in that dossier template**, contrary to the tests and release notes. It should be removed through a reviewed source change after verifying the full checkout; documentation edits do not fix the template. `etat-systemes` provides a blank system-state matrix example. Do not populate these public repository templates with real identifying or sensitive information.
 
 **Next:** [CLI Reference](CLI-Reference) · [Data Formats](Data-Formats) · [Security and Boundaries](Security-and-Boundaries)
