@@ -4,7 +4,7 @@
 
 ## Why this is opt-in
 
-The **19 historical models** retain their Kit **3.2.4** origin, existing independent `state_ref` identities and v9/v10 contracts. New `--authoring v11` workspaces use Kit draft.3. Arketype does **not** convert historical templates, allocate KQ/KP/KA/KS, infer identities from words, create external Wikidata QIDs or activate strict v11.
+The **19 historical models** retain their Kit **3.2.4** origin, existing independent `state_ref` identities and v9/v10 contracts. New `--authoring v11` workspaces use bundled Kit draft.3 unless the exact external draft.4 pair is explicitly selected. Arketype does **not** convert historical templates, allocate KQ/KP/KA/KS, infer identities from words, create external Wikidata QIDs or activate strict v11.
 
 ```bash
 python arketype.py create \
@@ -21,6 +21,16 @@ python arketype.py semantic-status --path ./essai-v11
 ```
 
 The new workspace contains an **empty canonical state**, a new `state_ref`, the draft.3 Kit and noncanonical guidance in `design/v11-semantic-readiness.json`. `semantic-status` reads local readiness metadata, **not** an independently qualified graph.
+
+## External draft.4 source pair (opt-in)
+
+```bash
+python arketype.py create --type referentiel-semantique --slug example-v11 \
+  --title 'Example draft.4' --parent . --authoring v11 \
+  --external-kit ../Authoring-Kit --framework ../Framework --dry-run
+```
+
+The preflight checks Kit version, `KIT_VERSION` and all 13 Framework pin digests. Remove `--dry-run` only after reviewing both roots and the destination. The independent Kit is not downloaded or silently upgraded. `arketype.instance.json` and `design/v11-semantic-readiness.json` identify the chosen Kit; `published=false`, `strict_v11_enabled=false`, `publication_authorized=false`. This path produces an empty design workspace, not a qualified graph. The full suite still requires original logo assets and build/v9 receipts absent in the snapshot.
 
 ## From blank scaffold to a valid v11 graph
 
@@ -50,3 +60,5 @@ This remains the bundled historical Kit 3.2.4 path. Reusing a template's `state_
 Arketype itself never creates domain facts, allocates arbitrary KQ/KP identifiers, approves a Wikidata mapping, downloads Wikidata, rewrites legacy texts or publishes a Kristal. Source migration is a reviewed operation of an authorized producer; the diK CLI provides lexical analysis and proposals, not canonical graph authority.
 
 **See also:** [[Getting-Started]] · [[diK-and-Dictionaries]] · [[diK-Catalog-Exchange-v11]] · [[Validation-and-Testing]].
+
+**Next owner gate:** reviewed Arketype-to-Kit registration in a disposable workspace with exact identity, lexical catalog and conversion-plan approvals. Source: `docs/17_BRANCH02_EXTERNAL_DRAFT4.md`.

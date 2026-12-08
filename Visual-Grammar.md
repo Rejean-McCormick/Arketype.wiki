@@ -28,3 +28,17 @@ A taxonomy is often a tree, but natural classification can include synonyms, exc
 Choose the pattern that best expresses the **main structural responsibility**, not merely what looks attractive. If the intended primary question is “what happened and when?”, start with a timeline. If it is “which systems have which states?”, start with a matrix. If it is “which class contains this object?”, start with a tree. Other motifs may be secondary projections.
 
 **Sources:** `inventaires/grammaire-visuelle.json`, `inventaires/archetypes-visuels.json`, `inventaires/diagrammes-situes.json`.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Visual grammar contract, not all renderers qualified.
+
+### Arketype visual grammar
+
+The same ten reader conventions apply to archetype cards and situated profiles: **linear**, **branching**, **hub**, **cluster**, **tree**, **timeline**, **matrix**, **casefile**, **multilayer**, and **network**.
+
+Each diagram is linked to its source in `inventaires/diagrammes-situes.json`. Nodes carry illustrative English labels; edges show a candidate arrangement, not verified evidence. The graphic shape is intentionally not a new Framework Logical Contract or a mandatory database schema.
+
+The authoritative catalogue sources for the visual projection are `catalogue.json`, `archetypes/*.json`, `inventaires/archetypes-visuels.json`, `inventaires/grammaire-visuelle.json`, `inventaires/profils-usage.json`, and `inventaires/diagrammes-situes.json`.
+
+Source du dépôt : `docs/10_GRAMMAIRE_VISUELLE.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

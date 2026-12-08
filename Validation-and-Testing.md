@@ -1,5 +1,11 @@
 # Validation and Testing
 
+## Independent snapshot check — V11
+
+The targeted `tests/test_branch02_external_kit.py` run on 2026-12-08 passed two tests; two requiring explicit external Kit and Framework sources were skipped. The broad suite was interrupted before completion, after failures were observed; no complete result is claimed. The bundled-kit/default and missing-input refusal checks passed, but the external draft.4 creation path is not independently qualified by this run.
+
+> **December 7 evidence:** See [[Kristal-EkoH]] for the targeted 0.2 checks, reported Windows run and pending full requalification. Historical evidence below is not superseded as a record of its own snapshot.
+
 Arketype 1.6.0 uses the standard-library `unittest` suite and bundled Authoring Kit tools to validate its **local design library and workspace scaffolds**.
 
 ## Supplied code snapshot (27 October 2026): reproduced results
@@ -25,7 +31,7 @@ The source repository's GitHub Actions workflow can run unit tests and local wor
 ## What checks cover
 
 - The **19** archetypes, source slugs, families, identities and neutral workspaces.
-- The **23** `design_only` recipes, **21** profiles and **40** situated diagrams.
+- The **26** `design_only` recipes, **24** profiles and **43** situated diagrams (including the unreleased LattiK extension; see [[LattiK-Navigation]]).
 - Distinct `state_ref` values and no claims of populated canonical domain truth.
 - The **expected** 19 historical v9 receipts (missing in the supplied code snapshot).
 - Correct separation of deposition and casefile forms (the supplied snapshot still contains an extra deposition form under `dossier-suivi`).

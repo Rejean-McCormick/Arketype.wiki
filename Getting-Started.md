@@ -53,6 +53,16 @@ python arketype.py semantic-status --path ./exemple-v11
 
 The new state is deliberately empty, with a noncanonical readiness guide. Actual KQ/KP and dictionary registration, opt-in validation and `build-v9` are separate Authoring Kit operations. After a valid v11 setup, an approved diK catalog can be imported as a new, separately validated revision by the Kit, never activated automatically. See [[Semantic-Authoring-v11]] and [[diK-Catalog-Exchange-v11]].
 
+### Optional external draft.4 path
+
+```bash
+python arketype.py create --type referentiel-semantique --slug example-v11 \
+  --title 'Example draft.4' --parent . --authoring v11 \
+  --external-kit ../Authoring-Kit --framework ../Framework --dry-run
+```
+
+The two paths must already exist locally and match the pinned versions. Remove `--dry-run` only after reviewing the destination and source roots. The readiness metadata reports the selected Kit; `published`, `strict_v11_enabled` and `publication_authorized` remain false. No migration or download is performed.
+
 ## 6. Preview a composition proposal
 
 ```bash

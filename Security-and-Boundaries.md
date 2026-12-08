@@ -31,3 +31,22 @@ Before building a real application around an archetype, specify: the responsible
 ## New v11 boundary
 
 An opaque KQ/KP identity is not a license to publish or verify a claim; a matching Wikidata QID or multilingual term is not evidence of exact equivalence without review. Arketype 1.6.0 neither allocates KQ, applies diK migration plans, nor pulls private graph text into network searches. Its optional diK alpha.7 bridge is explicitly configured and read-only. Kit draft.3 catalog adoption and migration are separate, reviewed producer operations, and a downloaded/local digest alone does not authenticate Wikidata facts. See [[Semantic-Authoring-v11]] and [[diK-Catalog-Exchange-v11]].
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Owner boundary, not blanket qualification.
+
+### Security, privacy and limits
+
+Arketype ships neutral templates and **no actual testimony, personnel records, clinical information, security credentials or domain facts**.
+
+- An empty template is not an authenticated collection system. Real witness or employee data requires explicit access controls, retention rules, lawful authority, audit mechanisms, and protections appropriate to its context.
+- A linked external state does not automatically grant permission to read it. Hosted projections and Context Packs require their own access checks.
+- Scientific, operational, legal and factual validation is **not** provided by a successful `check` or `build-v9`.
+- Publication and activation are distinct, authorized lifecycle steps; Arketype performs neither.
+- Machine-assisted transcripts, interpretations and summaries remain derived representations unless separately accepted under an applicable contract.
+- Content from a private source must not be copied into a public catalogue or generated view by default.
+
+The library is a framework-neutral design aid. The responsible domain owner must qualify any deployed system independently.
+
+Source du dépôt : `docs/05_SECURITE_ET_LIMITES.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

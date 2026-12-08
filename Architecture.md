@@ -1,3 +1,7 @@
+<!-- koa-multilingual-v6-20261129:begin -->
+> **Référence de développement multilingue :** Architecture multilingue du dépôt (`docs/MULTILINGUE_ARCHITECTURE.md`). Elle décrit le fonctionnement cible achevé et prévaut sur les anciennes orientations linguistiques. Les adaptations et vérifications du code (`docs/CODE_A_METTRE_A_JOUR_MULTILINGUE.md`) sont suivies séparément. Les états de version, preuves historiques, verrous et contrats d’exécution propriétaires restent inchangés.
+<!-- koa-multilingual-v6-20261129:end -->
+
 # Architecture
 
 Arketype describes **structural families**, not a single universal Kristal schema. A usable knowledge state may be linear, branching, hierarchical, clustered, event-based, layered, or composed across separately owned states.
@@ -26,7 +30,7 @@ Arketype describes **structural families**, not a single universal Kristal schem
 
 The repository contains **19** independently identifiable neutral Authoring Kit v9 template workspaces. The conceptual profiles and recipes do not create extra canonical states. They describe combinations that may be implemented after their logical contracts are designed.
 
-Arketype **1.6.0** retains the 19 original templates under bundled Authoring Kit **3.2.4**. Optional `--authoring v11` uses bundled Kit **4.0.0-draft.3**; the design baseline is Kristal Framework **11.0.0-draft.4**, and separately supplied diK **1.0.0-alpha.7** can be invoked for a read-only coverage report. The Kit alone is responsible for controlled catalog and canonical-artifact promotion, not Arketype. None of these modes makes Arketype an identity authority or a Framework conformance examiner. See [[Semantic-Authoring-v11]], [[diK-and-Dictionaries]] and [[diK-Catalog-Exchange-v11]].
+Arketype **1.6.0** retains the 19 original templates under bundled Authoring Kit **3.2.4**. Optional `--authoring v11` uses bundled Kit **4.0.0-draft.3**; the design baseline is Kristal Framework **11.0.0-draft.4**, and separately supplied diK **1.0.0-alpha.7** can be invoked for a read-only coverage report. The Kit alone is responsible for controlled catalog and canonical-artifact promotion, not Arketype. None of these modes makes Arketype an identity authority or a Framework conformance examiner. See [[Semantic-Authoring-v11]], [[diK-and-Dictionaries]] and [[diK-Catalog-Exchange-v11]]. The bundled draft.3 path remains available; the separate opt-in `--authoring v11 --external-kit PATH --framework PATH` selects independently installed Kit `4.0.0-draft.4` and Framework `11.0.0-draft.4`, with version and 13-file pin verification. Both routes create an empty, noncanonical design workspace; neither enables strict v11 nor authorizes publication. See [Semantic Authoring v11](Semantic-Authoring-v11).
 
 ## Example: a non-destructive troubleshooting composition
 
@@ -40,4 +44,4 @@ Arketype **1.6.0** retains the 19 original templates under bundled Authoring Kit
 
 Each component retains its own semantic purpose. The composition recipe is a proposal; no automatic canonical merge occurs.
 
-**See also:** [Data Formats](Data-Formats), [Composition Recipes](Composition-Recipes), [Security and Boundaries](Security-and-Boundaries).
+**See also:** Data Formats (`wiki/Data-Formats`), Composition Recipes (`wiki/Composition-Recipes`), Security and Boundaries (`wiki/Security-and-Boundaries`).

@@ -23,7 +23,7 @@ Avoid copying a template directory and treating its `state_ref`, receipts, or ar
 
 ## Optional v11-ready creation
 
-The 19 supplied historical templates remain on their original Kit 3.2.4 profile. To initialize a **new** blank Kit 4.0.0-draft.3 scaffold, use `create --authoring v11`; this creates `design/v11-semantic-readiness.json` but no canonical KQ/KP, valid dictionary or live Framework qualification. See [[Semantic-Authoring-v11]] and [[diK-Catalog-Exchange-v11]].
+The 19 supplied historical templates remain on their original Kit 3.2.4 profile. To initialize a **new** blank Kit 4.0.0-draft.3 scaffold, use `create --authoring v11`; this creates `design/v11-semantic-readiness.json` but no canonical KQ/KP, valid dictionary or live Framework qualification. See [[Semantic-Authoring-v11]] and [[diK-Catalog-Exchange-v11]]. The bundled draft.3 path remains available; the separate opt-in `--authoring v11 --external-kit PATH --framework PATH` selects independently installed Kit `4.0.0-draft.4` and Framework `11.0.0-draft.4`, with version and 13-file pin verification. Both routes create an empty, noncanonical design workspace; neither enables strict v11 nor authorizes publication. See [Semantic Authoring v11](Semantic-Authoring-v11).
 
 ## What creation does *not* do
 

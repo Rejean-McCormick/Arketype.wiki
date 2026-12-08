@@ -1,5 +1,19 @@
 # Data Formats and Inventory Relationships
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). EkoH design candidates only; schema validation is not evidence of contribution, access or owner adoption.
+
+**Snapshot references:** `contracts/kristal-ekoh/experience.schema.json`, `contracts/kristal-ekoh/portfolio.schema.json`, `contracts/kristal-ekoh/excerpt-preview.schema.json`.
+
+
+## Kristal EkoH 0.2 candidate: experience vs. competency
+
+PRF-24 remains a `dossier-suivi` profile; there is no additional Savoir-Faire archetype. An experience has its own owner-allocated URN, revision, author, date and context. Role, occupation, actual task and contribution must not be collapsed; `performance_state` distinguishes declared, assigned, performed_claimed and contribution_unknown. Typed known values need a method and versioned scale; unknown/not_measured/not_applicable/indeterminate must not be converted to zero. ESCO URI syntax checks are not semantic catalogue verification. These contracts are design candidates, not native states or signed assessments. See [Kristal EkoH](Kristal-EkoH).
+
+**Snapshot references:** `contracts/kristal-ekoh/EXPERIENCE.md`, `contracts/kristal-ekoh/experience.schema.json`.
+
+
 Arketype's inventories are JSON files under source control. They provide **descriptive design metadata**, not authoritative domain state. The catalogue HTML is generated from these inputs and from the individual archetype files.
 
 ## Data layout

@@ -27,3 +27,13 @@
 
 - [v1.6 Wiki Update Notes](Update-Notes-v1-6)
 - [v1.5 Notes (Historical)](Update-Notes-v1-5)
+
+- [LattiK Navigation](LattiK-Navigation)
+
+- [Kristal EkoH](Kristal-EkoH)
+
+**December 2026 updates**
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+- [Contract shapes in the snapshot](Snapshot-Contract-Reference)

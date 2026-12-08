@@ -1,6 +1,6 @@
 # CLI Reference
 
-Run `python arketype.py` from the repository root. The CLI ships with the complete Arketype archive and delegates workspace initialization and checks to the bundled Authoring Kit.
+Run `python arketype.py` from the repository root. The CLI ships with the complete Arketype archive and delegates workspace initialization and checks to the bundled Kit by default or an explicitly selected external Kit for the v11 draft.4 path.
 
 | Command | Purpose | Example |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ Run `python arketype.py` from the repository root. The CLI ships with the comple
 |---|---|
 | `create --authoring legacy` | Default Kit 3.2.4 neutral historical workspace |
 | `create --authoring v11` | Create a **new, empty** Kit 4.0.0-draft.3 workspace plus noncanonical readiness guidance |
+| `create --authoring v11 --external-kit PATH --framework PATH` | Opt-in external Kit 4.0.0-draft.4 and Framework 11.0.0-draft.4; checks 13 pinned files, empty workspace only |
 | `compose --authoring v11` | Optional v11-ready neutral composition scaffold; no automatic canonical merging |
 | `semantic-status --path PATH` | Inspect local v11 profile/readiness metadata **only** |
 | `dik-coverage --dik-root DIR --project FILE --locales fr,en,fr-CA` | Run explicitly selected local diK `1.0.0-alpha.7` in **read-only** report mode |

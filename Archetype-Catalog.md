@@ -269,3 +269,24 @@ The table below lists **all 19 structural archetypes** shipped in Arketype 1.6.0
 Every archetype is a candidate design. The local template has zero committed domain knowledge by default. A valid production Kristal still needs domain-specific source integrity, validation, logical contracts, lifecycle rules, and (when applicable) access controls.
 
 **See also:** [Visual Grammar](Visual-Grammar) · [Use-Case Profiles](Use-Case-Profiles) · [Working with Templates](Working-with-Templates).
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Scoped EkoH qualification, not all archetypes.
+
+### Kristal EkoH — qualification du lot 01 (2026-12-06)
+
+**Statut :** profil métier candidat, enregistré ; qualification ciblée locale, pas de qualification de release.
+
+### Preuves Windows communiquées par le propriétaire
+
+| Contrôle | Résultat |
+|---|---|
+| `git diff --check` | 0 |
+| `python -m unittest discover -s tests -p test_kristal_ekoh.py -v` | 1/1, OK, 0.743 s |
+| `python arketype.py profiles` | Code 0, PRF-24 `kristal-ekoh` → `dossier-suivi` |
+| GitSink | commit `6756b8f`, push réussi |
+
+Les contrôles sont rapportés à partir de la console du propriétaire ; ils n'ont pas été rejoués pour cet overlay documentaire. Ils vérifient l'espace vierge et l'enregistrement, pas les assertions d'une personne ni la conformité d'un état admis.
+
+Source du dépôt : `docs/20_KRISTAL_EKOH_QUALIFICATION_2026-12-06.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

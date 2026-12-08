@@ -1,8 +1,14 @@
 # Arketype — Wiki
 
+> **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
+
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
+> **December 7 source checkpoint:** PRF-24 / [[Kristal-EkoH]] adds an unreleased experience candidate 0.2. The declared release remains 1.6.0; historical October 27 snapshot checks below are not current test results.
+
 <img src="assets/logo-k.svg" alt="Official Kristal logo" width="220">
 
-**Declared release: Arketype `1.6.0`** — a non-normative visual and structural design library for Kristal workspaces. Its optional ecosystem baseline is **Kristal Framework `11.0.0-draft.4`**, bundled **Authoring Kit `4.0.0-draft.3`** for new v11-ready workspaces, and a **separately supplied diK `1.0.0-alpha.7`** CLI. These are draft/alpha dependencies, **not** a claim of full cross-repository qualification.
+**Declared release: Arketype `1.6.0`** — a non-normative visual and structural design library for Kristal workspaces. Its optional ecosystem baseline is **Kristal Framework `11.0.0-draft.4`**, bundled **Authoring Kit `4.0.0-draft.3`** for new v11-ready workspaces, and a **separately supplied diK `1.0.0-alpha.7`** CLI. These are draft/alpha dependencies, **not** a claim of full cross-repository qualification. The bundled draft.3 path remains available; the separate opt-in `--authoring v11 --external-kit PATH --framework PATH` selects independently installed Kit `4.0.0-draft.4` and Framework `11.0.0-draft.4`, with version and 13-file pin verification. Both routes create an empty, noncanonical design workspace; neither enables strict v11 nor authorizes publication. See [Semantic Authoring v11](Semantic-Authoring-v11).
 
 Arketype answers: **Which structural archetype fits the knowledge you want to preserve?** It does not own the truth of domain facts, allocate semantic identifiers, approve Wikidata mappings, or publish Kristals.
 
@@ -12,9 +18,9 @@ Arketype answers: **Which structural archetype fits the knowledge you want to pr
 | --- | ---: | --- |
 | Structural archetypes | **19** | Stable source slugs and IDs |
 | Neutral historical workspace templates | **19** | Independent `state_ref` identities; legacy Kit 3.2.4 |
-| Composition recipes | **23** | Proposals marked `design_only`, not canonical merges |
-| Use-case profiles | **21** | Situated design and authority/data constraints |
-| Situated visual diagrams | **40** | Illustrative projections, not native Kristal graphs |
+| Composition recipes | **26** | Proposals marked `design_only`, not canonical merges |
+| Use-case profiles | **24** | Situated design and authority/data constraints |
+| Situated visual diagrams | **43** | Illustrative projections, not native Kristal graphs |
 | Visual patterns | **10** | Shared reader conventions |
 
 Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype.pyw` for the optional Windows desktop launcher. This Wiki includes the supplied original SVG (`assets/logo-k.svg`, matching the recorded SHA-256). The **uploaded code snapshot**, however, does not contain the application `assets/` files; their presence in a complete local checkout must be verified.
@@ -43,3 +49,7 @@ Use `catalogue/index.html` for the offline visual catalogue, or `Lancer_Arketype
 Arketype's own tests validate design consistency and the local scaffold, not factual correctness, legal/clinical suitability, Framework TCK conformance, live Wikidata integration, publication or activation.
 
 **See also:** [[Architecture]] · [[Security-and-Boundaries]] · [[Glossary]] · [[FAQ]] · [[Update-Notes-v1-6]] · [[Snapshot-Verification-2026-10-27]].
+
+## LattiK navigation
+
+[Crystalline Navigation](LattiK-Navigation) describes PRF-23 and the separate ARK-20 proposal.

@@ -1,6 +1,6 @@
 # Ecosystem Compatibility
 
-**Arketype 1.6.0 ecosystem baselines:** Framework **11.0.0-draft.4**, optional Authoring Kit **4.0.0-draft.3** for new v11 workspaces, and separately supplied **diK 1.0.0-alpha.7** for an explicitly configured read-only coverage report. Historical templates continue to use Kit **3.2.4**.
+**Arketype 1.6.0 ecosystem baselines:** Framework **11.0.0-draft.4**, optional Authoring Kit **4.0.0-draft.3** for new v11 workspaces, and separately supplied **diK 1.0.0-alpha.7** for an explicitly configured read-only coverage report. Historical templates continue to use Kit **3.2.4**. The bundled draft.3 path remains available; the separate opt-in `--authoring v11 --external-kit PATH --framework PATH` selects independently installed Kit `4.0.0-draft.4` and Framework `11.0.0-draft.4`, with version and 13-file pin verification. Both routes create an empty, noncanonical design workspace; neither enables strict v11 nor authorizes publication. See [Semantic Authoring v11](Semantic-Authoring-v11).
 
 ## What the desktop inspector does
 
