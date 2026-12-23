@@ -1,5 +1,11 @@
 # Arketype — Wiki
 
+<!-- koa-wiki-source-review-20261223:begin -->
+> **Source review — 23 December 2026.** The December EkoH and Organisation Operations evidence clarifies the candidate native v9 designs without changing the framework contract or granting permissions.
+>
+> **Version/scope: ** 1.6.0 declared release; PRF-24/25 development evidence. See [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23) for sources, limitations and dated evidence.
+<!-- koa-wiki-source-review-20261223:end -->
+
 > **Multilingual design:** the target architecture and implementation backlog are distinct from release evidence.
 
 - [Architecture multilingue cible](Architecture-multilingue-cible)

@@ -1,5 +1,9 @@
 # Kristal EkoH
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The PRF-24 EkoH native blank is a v9 state with no linked owner, experience, consent or publication; strict v11 stays disabled. The owner report records 18 profile tests, two blank Framework checks, 40 synthetic capsules and 164 experiences. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 The `kristal-ekoh` usage profile creates an empty personal workspace from the existing `dossier-suivi` archetype. Experience candidate 0.2 describes contextual work and individual contributions with professional sources, ESCO concepts and typed valuations. It preserves the historical portfolio 0.1 and does not grant admission. See `contracts/kristal-ekoh/EXPERIENCE.md` for the mapping and excerpt preview. The recipe adds references to official concepts, supporting records and revision history.
 
 The candidate payload schema lives in `contracts/kristal-ekoh/portfolio.schema.json`. A synthetic FakePlant example ships alongside it. The accompanying integration design defines how EkoH would index a limited, revocable excerpt.

@@ -1,5 +1,9 @@
 # Validation and Testing
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The PRF-25 17 December local Lot 14 R3 records Orgo R3 57/57, Konnaxion R2 13/13, Koali 12/12 and 117 tests, and two v9 archives checked 15/15 each. This is authenticated local byte-level evidence, not global safety or production authority. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 ## Independent snapshot check — V11
 
 The targeted `tests/test_branch02_external_kit.py` run on 2026-12-08 passed two tests; two requiring explicit external Kit and Framework sources were skipped. The broad suite was interrupted before completion, after failures were observed; no complete result is claimed. The bundled-kit/default and missing-input refusal checks passed, but the external draft.4 creation path is not independently qualified by this run.

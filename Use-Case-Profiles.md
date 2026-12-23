@@ -1,5 +1,9 @@
 # Use-Case Profiles
 
+<!-- koa-wiki-source-review-20261223:topic -->
+> **23 December 2026 source update.** The 40 synthetic identities are distinct: 21 scenario actors (35 expected World bridges) and 19 employees without actor role. Konnaxion owns effective holder binding, consent/admission/share and ESCO discovery. [Source review — 23 December 2026](Etat-du-snapshot-2026-12-23).
+
+
 Arketype includes **24 situated profiles**. Each links a primary archetype to optional supporting forms and a design-only assembly. Their examples below are fictitious and explain structure; they are not sample canonical domain records.
 
 | Profile | Usage · domain | Primary archetype | Assembly |
